@@ -9,3 +9,6 @@ class Six_Sided_Die:
         print(roll)
 
 die: Six_Sided_Die = Six_Sided_Die
+
+for _ in range (10):
+    die.dice_roll()
