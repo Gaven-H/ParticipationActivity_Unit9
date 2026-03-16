@@ -7,3 +7,5 @@ class Six_Sided_Die:
     def dice_roll(self) -> (None):
         roll: int = random.randint(1, self.sides)
         print(roll)
+
+die: Six_Sided_Die = Six_Sided_Die
